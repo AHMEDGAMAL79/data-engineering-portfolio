@@ -1,29 +1,36 @@
-# Ahmed Gamal - Data Engineering Journey
+# Ahmed Gamal | Data Engineering Journey
 
-Hi, I'm Ahmed — a passionate learner transitioning into the field of **Data Engineering** from scratch.. 
+![Status](https://img.shields.io/badge/status-learning%20in%20public-brightgreen?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
-This repository serves as my living portfolio and personal knowledge base, documenting my entire learning journey in a transparent and structured way. Here, you'll find my progress through foundational concepts, hands-on projects, tool explorations, and production-grade solutions as I build expertise in modern data engineering practices.
+Hi, I'm Ahmed, moving into **Data Engineering** from a career in accounting and construction materials coordination. This repository is my living portfolio: what I learn, what I build, and how I get better each day.
 
-My goal is to master the end-to-end data lifecycle: from ingestion and transformation to orchestration, storage, scalability, and observability — using industry-standard tools such as Python, SQL, Apache Spark, Airflow, dbt, Kafka/Redpanda, Docker, Kubernetes, and major cloud platforms (AWS, GCP, Azure).
+## Goal
+Master the full data lifecycle (ingestion, transformation, orchestration, storage, scalability and observability) with Python, SQL, Apache Spark, Airflow, dbt, Kafka/Redpanda, Docker, Kubernetes and the major clouds (AWS, GCP, Azure).
 
-Through consistent daily effort, real-world projects, and contributions to open-source (when ready), I aim to grow into a proficient Data Engineer capable of designing and maintaining reliable, scalable, and efficient data systems.
+## Roadmap
+- [x] Technical English
+- [ ] Linux and Bash
+- [ ] Git and GitHub
+- [ ] Advanced Python and SQL
+- [ ] Data modeling and ETL pipelines
+- [ ] Airflow, dbt and Spark
+- [ ] Docker and cloud fundamentals
 
-Thank you for visiting — feel free to explore my projects, follow along, or reach out with feedback. This journey is just beginning.
+## Projects
+| Project | What it does |
+| --- | --- |
+| [bestanden](https://github.com/AHMEDGAMAL79/bestanden) | Waitlist page for a German B1 exam coach |
 
-### Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/ahmed-gamal-138945232)  
-[![X (Twitter)](https://img.shields.io/badge/X-Follow-black?logo=x&style=flat-square)](https://x.com/gglamar355)  
-[![Substack](https://img.shields.io/badge/Substack-Read-orange?logo=substack&style=flat-square)](https://ahmedgamalmohamed.substack.com)  
-[![Medium](https://img.shields.io/badge/Medium-Follow-black?logo=medium&style=flat-square)](https://ahmedgy79.medium.com)  
+More projects will be added here as I ship them.
+
+## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/ahmed-gamal-138945232)
+[![X](https://img.shields.io/badge/X-Follow-black?logo=x&style=flat-square)](https://x.com/gglamar355)
+[![Substack](https://img.shields.io/badge/Substack-Read-orange?logo=substack&style=flat-square)](https://ahmedgamalmohamed.substack.com)
+[![Medium](https://img.shields.io/badge/Medium-Follow-black?logo=medium&style=flat-square)](https://ahmedgy79.medium.com)
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail&style=flat-square)](mailto:ahmedgamalmgy@gmail.com)
 
-**Currently learning:** Technical English → Linux & Bash → Git → Advanced Python & SQL → Big Data & Cloud Fundamentals  
-
-**Next milestones:** Build ETL pipelines, deploy with Airflow, master data modeling, and contribute to open-source data projects.
-
-Let's build the future of data, one commit at a time. 🚀
-
-
+*Let's build the future of data, one commit at a time.* 🚀
 
 ### Progress Log
 
